@@ -1,6 +1,6 @@
 # 🎓 Student Performance Prediction Website
 
-A simple and responsive web application that predicts student academic performance based on study hours, attendance, previous marks, and assignment score.
+A responsive web application that estimates student academic performance using study hours, attendance, previous marks, and assignment score.
 
 # 🌐 Live Demo 
 https://sakshi2511gupta-coder.github.io/student-performance-prediction/
@@ -81,15 +81,21 @@ This project was created to understand:
 
 This project uses a rule-based calculation for demonstration and learning purposes. It is not a trained Machine Learning model.
 
+## 🔮 Future Improvements
+
+* Integrate a real Machine Learning model.
+* Use a suitable student performance dataset.
+* Add personalized academic improvement suggestions.
+* Introduce student login and authentication.
+* Store and manage student performance records.
+* Add more detailed performance analytics.
+
 ## 👩‍💻 Author
 
 **Sakshi Gupta**
+B.Tech CSE (AI & Data Science) Student 
+• GitHub: @sakshi2511gupta-coder
 
-## ⭐ Future Improvements
+⭐ If you find this project useful, consider giving it a star!
 
-* Add a real Machine Learning model
-* Use a student dataset
-* Add login functionality
-* Store student records
-* Add advanced performance analytics
-* Connect the frontend with a Python backend
+Built with HTML, CSS & JavaScript 
